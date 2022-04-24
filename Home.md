@@ -1,4 +1,4 @@
-## 👋 Welcome to the nguyen-ngoc-thach wiki!
+👋 Welcome to the nguyen-ngoc-thach wiki!
 
 Bookmark the tools or website that support to create Github Profile Page for more beautiful.
 
